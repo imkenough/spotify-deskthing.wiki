@@ -8,8 +8,7 @@ the Spotify [Car Thing](https://www.pcmag.com/reviews/spotify-car-thing?test_uui
 
 
 ### also see
-#### during my research leading up to this project i stumbled upon some gold;
-all of these being inspiration/variants of the same idea.
+during my research leading up to this project i stumbled upon some gold. all of these being variants of the same idea.
 
 1. This [video](https://youtu.be/SWiPIBWvgIU) by Keep Everything Yours showcasing his first version of this project. 
 2. [this is v2](https://youtu.be/eyedZ4ko-uQ) also by Keep Everything Yours in which he talks about Spotify car thing directly and improves upon his first idea more
