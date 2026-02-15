@@ -22,7 +22,7 @@ The following pins are defined in `deskthing.ino`:
 | **BTN_EXTRA** | 14 | Force refresh track info |
 
 ### Display Connection (SPI)
-The display pins are typically configured in the `TFT_eSPI` library's `User_Setup.h`. Based on `userrsetup.h`:
+The display pins are typically configured in the `TFT_eSPI` library's `User_Setup.h`. Based on `User_Setup.h.example`:
 
 - **MOSI**: 23
 - **SCLK**: 18
