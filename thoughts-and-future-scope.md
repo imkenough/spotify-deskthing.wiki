@@ -1,4 +1,4 @@
-although the final thingamajig looks shabby - this project was a **_~35 hr stint_** from start to finish; and i think it turned out well given the time, resources _and the lack of sleep_. But this is a good basis for a custom finished project.
+although the final _thingamajig_ looks shabby - this project was a oneshot **_~35 hr stint_** from start to finish; and i think it turned out well given the time, resources _and the lack of sleep_. But this is a good basis for a custom finished project.
 
 the Spotify [Car Thing](https://www.pcmag.com/reviews/spotify-car-thing?test_uuid=04IpBmWGZleS0I0J3epvMrC&test_variant=A) is the main reason this project exists. i wanted to purchase one for my desk but they discontinued it. and also 
 <img src="https://github.com/user-attachments/assets/6719a76d-113c-4b02-9fab-22e5e0793efa" width="400" />
