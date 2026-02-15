@@ -22,7 +22,7 @@ all of these being inspiration/variants of the same idea.
 
 ### future scope
 
-1. the [ESP32-2432S028R](https://github.com/witnessmenow/ESP32-Cheap-Yellow-Display) or CYD or cheap yellow display, is a much better package for projects like this. 
+1. the [ESP32-2432S028R](https://github.com/witnessmenow/ESP32-Cheap-Yellow-Display) or CYD or cheap yellow display.
 2. A custom 3d printed shell would do wonders for custom projects like this.
 3. different display: this project was first based on the [16x2 i2c lcd display](https://content.instructables.com/FOO/43YG/LR4XNY5S/FOO43YGLR4XNY5S.jpg?frame=true&width=1024&height=1024&fit=bounds) of which there's also a oled variant. [proto.jpg](https://github.com/user-attachments/assets/7a7796c0-6d97-408a-87e2-aa6039d0dc6e)
 4. better code. _although all these projects are really held back by the spotify api. which itself is currently undergoing some changes as of writing this._
