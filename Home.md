@@ -11,7 +11,7 @@ Getting your Desk Thing up and running is a straightforward process:
 1.  **Hardware Assembly**: Wire your ESP32 to an ILI9341 TFT display and connect up to 6 tactile push buttons.
 2.  **Software Configuration**:
     - Rename `config.h.example` to `config.h`.
-    - Input your WiFi credentials and Spotify Developer Client ID/Secret.
+    - Input your WiFi credentials and [Spotify Developer Client ID/Secret](https://github.com/imkenough/spotify-deskthing?tab=readme-ov-file#setup-instructions).
 3.  **Library Installation**: Ensure you have `TFT_eSPI`, `TJpg_Decoder`, and `ArduinoJson` installed in your Arduino IDE.
 4.  **Flash the Firmware**: Upload the `deskthing.ino` sketch to your ESP32.
 5.  **One-Time Authentication**: Follow the on-screen instructions to visit the local IP and link your Spotify account. No hardcoded tokens required!
